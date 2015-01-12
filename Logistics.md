@@ -14,7 +14,7 @@ TBA
 
 __Directions__  
 
-See [directions page](https://github.com/ropensci/hackathon/wiki/Directions) for more info on how to get from airport to hotel and to GitHub.
+See [directions page](https://github.com/ropensci/unconf/wiki/Directions) for more info on how to get from airport to hotel and to GitHub.
 
 __Food preferences__  
 
