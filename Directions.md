@@ -25,7 +25,7 @@ GitHub is also a short walk from the hotel.
 ## Bike parking for local folks
 
 For bike commuters there is bike storage at GitHub HQ!
-Super easy to reach the new location from Montgomery street Bart  
+Super easy to reach their location from Montgomery street Bart  
 1. Exit towards 2nd street  
 2. Left on 2nd  
 3. Left on Brannan  
