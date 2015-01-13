@@ -20,7 +20,7 @@ See [directions page](https://github.com/ropensci/unconf/wiki/Directions) for mo
 
 __Food preferences__  
 
-[Diet restrictions](http://doodle.com/TBA) We'll cater breakfast and lunch at GitHub so please let us know if you've got any restrictions or preferences. If something's not on that list, drop [@karthik](https://github.com/karthik) an email.
+[Diet restrictions](http://bit.ly/ropensci_food) We'll cater breakfast and lunch at GitHub so please let us know if you've got any restrictions or preferences. If something's not on that list, drop [@karthik](https://github.com/karthik) an email.
 
 __Code of conduct__  
 
