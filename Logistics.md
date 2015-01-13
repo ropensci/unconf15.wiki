@@ -1,5 +1,3 @@
-_Note: This page (for 2015) is still a work in progress. Some links do not yet work_
-
 * Travel
 * Hotels
 * Directions
