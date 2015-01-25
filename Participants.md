@@ -1,3 +1,3 @@
 There is a full list here: http://unconf.ropensci.org/ but at some point we should populate this page along with GitHub and Twitter usernames.
 
-- Karthik [@karthik](github.com/karthik), [@_inundata](https://twitter.com/_inundata)
+- Karthik [@karthik](https://github.com/karthik), [@_inundata](https://twitter.com/_inundata)
