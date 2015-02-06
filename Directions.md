@@ -1,7 +1,7 @@
 ## Directions from SFO to hotel
 
 * Take any BART train from SFO and get off at Montgomery Street.
-* From here, it's a short walk to the hotel
+* From here, it's a short walk (9 blocks down 2nd st) or cab ride to the hotel.
 
 ![courtside_mariott](http://i.imgur.com/b9Hv3jU.png)
 
