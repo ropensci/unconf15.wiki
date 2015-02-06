@@ -1,16 +1,16 @@
 ## Directions from SFO to hotel
 
-* Take any BART train from SFO and get off at Powell Street.
+* Take any BART train from SFO and get off at Montgomery Street.
 * From here, it's a short walk to the hotel
 
-![SFO to hotel](http://i.imgur.com/iqSW41O.png)
+![courtside_mariott](http://i.imgur.com/b9Hv3jU.png)
 
 ## Directions from the hotel to GitHub
 
 GitHub is also a short walk from the hotel.
 * 88 Colin P. Kelly Street, San Francisco, CA (main entrance, come in through here if you're walking)
 * 275 Brannan Street, San Francisco, CA (bike storage here, employee entrance)
-![Hotel-to-Github](http://i.imgur.com/QgMyMtC.png)
+
 
 ## This is the building you are looking for:
 
