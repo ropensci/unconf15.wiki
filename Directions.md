@@ -7,6 +7,8 @@
 
 ## Directions from the hotel to GitHub
 
+![hotel_to_github](http://i.imgur.com/0uMxyq1.png)
+
 GitHub is also a short walk from the hotel.
 * 88 Colin P. Kelly Street, San Francisco, CA (main entrance, come in through here if you're walking)
 * 275 Brannan Street, San Francisco, CA (bike storage here, employee entrance)
