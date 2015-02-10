@@ -13,3 +13,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - Gabor [@gaborcsardi](https://github.com/gaborcsardi), [@gaborcsardi](https://twitter.com/gaborcsardi)
 - Rich [@richfitz](https://github.com/richfitz), [@phylorich](https://twitter.com/phylorich)
 - Andee [@andeek](https://github.com/andeek), [@andeekaplan](https://twitter.com/andeekaplan)
+- Tim [@timphan](https://github.com/timphan), [@timothy_phan](https://twitter.com/timothy_phan)
