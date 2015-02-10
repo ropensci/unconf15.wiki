@@ -14,3 +14,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - Rich [@richfitz](https://github.com/richfitz), [@phylorich](https://twitter.com/phylorich)
 - Andee [@andeek](https://github.com/andeek), [@andeekaplan](https://twitter.com/andeekaplan)
 - Tim [@timphan](https://github.com/timphan), [@timothy_phan](https://twitter.com/timothy_phan)
+- Kellie [@kellieotto](https://github.com/kellieotto), [@kellieotto](https://twitter.com/kellieotto)
