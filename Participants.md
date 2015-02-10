@@ -11,3 +11,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - Joe [@jcheng5](https://github.com/jcheng5), [@jcheng](https://twitter.com/jcheng)
 - Erin [@ledell](https://github.com/ledell), [@ledell](https://twitter.com/ledell)
 - Gabor [@gaborcsardi](https://github.com/gaborcsardi), [@gaborcsardi](https://twitter.com/gaborcsardi)
+- Rich [@richfitz](https://github.com/richfitz), [@phylorich](https://twitter.com/phylorich)
