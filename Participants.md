@@ -2,3 +2,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 
 - Karthik [@karthik](https://github.com/karthik), [@_inundata](https://twitter.com/_inundata)
 - Scott [@sckott](https://github.com/sckott), [@recology_](https://twitter.com/recology_)
+- Gabe [@gmbecker](https://github.com/gmbecker), [@groundwalkergmb](https://twitter.com/groundwalkergmb)
