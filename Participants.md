@@ -5,3 +5,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - Gabe [@gmbecker](https://github.com/gmbecker), [@groundwalkergmb](https://twitter.com/groundwalkergmb)
 - Hilary [@hilaryparker](https://github.com/hilaryparker), [@hspter](https://twitter.com/hspter)
 - Dirk [@eddelbuettel](https://github.com/eddelbuettel), [@eddelbuettel](https://twitter.com/eddelbuettel), [edd@debian.org](mailto:edd@debian.org)
+- Roger [@rdpeng](https://github.com/rdpeng), [@rdpeng](https://twitter.com/rdpeng)
