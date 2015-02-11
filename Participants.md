@@ -18,3 +18,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - Shaun [@sjackman](https://github.com/sjackman), [@sjackman](https://twitter.com/sjackman)
 - Jamie [@jafflerbach](https://github.com/jafflerbach),[@jafflerbach](https://twitter.com/jafflerbach)
 - Ryan [@hafen](https://github.com/hafen), [@hafenstats](https://twitter.com/hafenstats)
+- Lincoln [@lmullen](https://github.com/lmullen), [@lincolnmullen](https://twitter.com/lincolnmullen)
