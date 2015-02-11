@@ -20,3 +20,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - Ryan [@hafen](https://github.com/hafen), [@hafenstats](https://twitter.com/hafenstats)
 - Lincoln [@lmullen](https://github.com/lmullen), [@lincolnmullen](https://twitter.com/lincolnmullen)
 - Susan [@srvanderplas](https://github.com/srvanderplas), [@srvanderplas](https://twitter.com/srvanderplas)
+- Jeroen [@jeroenooms](https://github.com/jeroenooms), [@opencpu](https://twitter.com/opencpu)
