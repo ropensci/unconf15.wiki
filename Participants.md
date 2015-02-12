@@ -22,3 +22,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - Susan [@srvanderplas](https://github.com/srvanderplas), [@srvanderplas](https://twitter.com/srvanderplas)
 - Jeroen [@jeroenooms](https://github.com/jeroenooms), [@opencpu](https://twitter.com/opencpu)
 - craig [@craigcitro](https://github.com/craigcitro), [@craigcitro](https://twitter.com/craigcitro)
+- Amy [@amyehodge](https://github.com/amyehodge)
