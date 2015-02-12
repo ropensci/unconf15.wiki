@@ -23,3 +23,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - Jeroen [@jeroenooms](https://github.com/jeroenooms), [@opencpu](https://twitter.com/opencpu)
 - craig [@craigcitro](https://github.com/craigcitro), [@craigcitro](https://twitter.com/craigcitro)
 - Amy [@amyehodge](https://github.com/amyehodge)
+- Ben [@benmarwick](https://github.com/benmarwick), [@benmarwick](https://twitter.com/benmarwick)
