@@ -24,3 +24,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - craig [@craigcitro](https://github.com/craigcitro), [@craigcitro](https://twitter.com/craigcitro)
 - Amy [@amyehodge](https://github.com/amyehodge)
 - Ben [@benmarwick](https://github.com/benmarwick), [@benmarwick](https://twitter.com/benmarwick)
+- François [@fmichonneau](https://github.com/fmichonneau), [@fmic_](https://twitter.com/fmic_)
