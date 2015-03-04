@@ -1,6 +1,6 @@
 * [SFO → Unconf hotel](https://github.com/ropensci/unconf/wiki/Directions#directions-from-sfo-to-hotel)
 * [Unconf hotel → GitHub](https://github.com/ropensci/unconf/wiki/Directions#directions-from-the-hotel-to-github)
-* [Getting to GitHub](https://github.com/ropensci/unconf/wiki/Directions#BART-directions) (for locals)
+* [Getting to GitHub](https://github.com/ropensci/unconf/wiki/Directions#bart-directions) (for locals)
 
 
 
