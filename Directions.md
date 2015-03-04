@@ -7,7 +7,7 @@
 ## Directions from SFO to hotel
 
 * Take any BART train from SFO and get off at Montgomery Street.
-* From here, it's a short walk (9 blocks down 2nd st) or cab ride to the hotel.
+* From here, it's a short walk (0.4 miles down 2nd st) or cab ride to the hotel.
 
 ![courtside_mariott](http://i.imgur.com/b9Hv3jU.png)
 
@@ -23,7 +23,7 @@ GitHub is also a short walk from the hotel.
 
 * Off at Montgomery Street
 * Head down 2nd Street
-* Right on Brannan, right on Colin P Kelley
+* Left on Brannan, right on Colin P Kelley
 * GitHub is the corner building
 
 ## The GitHub building
