@@ -1,3 +1,15 @@
+* [SFO → Unconf hotel](https://github.com/ropensci/unconf/wiki/Directions#directions-from-sfo-to-hotel)
+* [Unconf hotel GitHub](https://github.com/ropensci/unconf/wiki/Directions#directions-from-the-hotel-to-github)
+* [Getting to GitHub](https://github.com/ropensci/unconf/wiki/Directions#BART-directions) (for locals)
+
+
+## BART directions
+
+* Off at Montgomery Street
+* Head down 2nd Street
+* Right on Brannan, right on Colin P Kelley
+* GitHub is the corner building
+
 ## Directions from SFO to hotel
 
 * Take any BART train from SFO and get off at Montgomery Street.
@@ -14,15 +26,15 @@ GitHub is also a short walk from the hotel.
 * 275 Brannan Street, San Francisco, CA (bike storage here, employee entrance)
 
 
-## This is the building you are looking for:
-
-* Brannan Street Entrance: This is where the bike storage is. It will likely be locked, so try to wave down a security guard inside. If all else fails head around the corner to the main entrance- the Colin P. Kelly Street Entrance
-
-![Brannan Street Entrance](http://i.imgur.com/A2gI9T0.jpg)
+## The GitHub building
 
 * Colin P. Kelly Street Entrance:
 
 ![Colin P Kelly Entrance](http://i.imgur.com/3V2nIJn.jpg)
+
+* Brannan Street Entrance: This is enterance for bike storage. If you can't get in this way, come by the main entrance.
+
+![Brannan Street Entrance](http://i.imgur.com/A2gI9T0.jpg)
 
 ## Bike parking for local folks
 
