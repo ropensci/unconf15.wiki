@@ -29,3 +29,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - Eric [@erichare](https://github.com/erichare), [@ericrhare](https://twitter.com/ericrhare)
 - Jillian [@jdunic](https://github.com/jdunic), [@jdunic](https://twitter.com/jdunic)
 - Gabriela [@gdequeiroz](https://github.com/gdequeiroz), [@gdequeiroz](https://twitter.com/gdequeiroz)
+- Jenny [@jennybc](https://github.com/jennybc), [@jennybryan](https://twitter.com/jennybryan)
