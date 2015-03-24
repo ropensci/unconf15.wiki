@@ -30,5 +30,5 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - Jillian [@jdunic](https://github.com/jdunic), [@jdunic](https://twitter.com/jdunic)
 - Gabriela [@gdequeiroz](https://github.com/gdequeiroz), [@gdequeiroz](https://twitter.com/gdequeiroz)
 - Jenny [@jennybc](https://github.com/jennybc), [@jennybryan](https://twitter.com/jennybryan)
-- Stephanie [@stephaniehicks](https://github.com/stephaniehicks), [@stephaniehicks](https//twitter.com/stephaniehicks)
-- Ben O [@baogorek](https://github.com/baogorek), [@baogorek](https//twitter.com/baogorek)
+- Stephanie [@stephaniehicks](https://github.com/stephaniehicks), [@stephaniehicks](https://twitter.com/stephaniehicks)
+- Ben O [@baogorek](https://github.com/baogorek), [@baogorek](https://twitter.com/baogorek)
