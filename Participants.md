@@ -33,3 +33,4 @@ There is a full list here: http://unconf.ropensci.org/ but at some point we shou
 - Stephanie [@stephaniehicks](https://github.com/stephaniehicks), [@stephaniehicks](https://twitter.com/stephaniehicks)
 - Ben O [@baogorek](https://github.com/baogorek), [@baogorek](https://twitter.com/baogorek)
 - Julie [@jules32](https://github.com/jules32), [@juliesquid](https://twitter.com/juliesquid)
+- Dani [@dani-lbnl](https://github.com/dani-lbnl), [@dani_lbnl](https://twitter.com/dani_lbnl)
